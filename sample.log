@@ -1,0 +1,7 @@
+2026-12-07 09:00 INFO Server started
+2026-12-07 09:01 DEBUG Request received
+2026-12-07 09:02 WARNING Slow response
+2026-12-07 09:03 ERROR Database timeout
+2026-12-07 09:04 ERROR Database timeout
+2026-12-07 09:05 CRITICAL Connection pool exhausted
+2026-12-07 09:06 INFO Retry successful
